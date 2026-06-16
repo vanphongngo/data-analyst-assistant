@@ -1,0 +1,17 @@
+apiVersion: 1
+
+datasources:
+  - name: Analytics
+    uid: analytics-pg
+    type: postgres
+    access: proxy
+    url: 127.0.0.1:5432
+    user: analytics
+    isDefault: true
+    jsonData:
+      database: analytics
+      sslmode: disable
+      postgresVersion: 1500
+      maxOpenConns: 10
+    secureJsonData:
+      password: trust-auth-unused

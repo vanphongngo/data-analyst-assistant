@@ -1,0 +1,9 @@
+.agentbase/
+.env
+.env.*
+.greennode.json
+.specstory/
+.DS_Store
+venv/
+__pycache__/
+*.pyc
