@@ -1,6 +1,35 @@
-# Data Analyst Assistant
+<div align="center">
 
-**Talk to your data. Ship insights.**
+# 📊 Data Analyst Assistant
+
+### _Talk to your data. Ship insights._
+
+**Upload a spreadsheet, ask in plain language, and get QA-verified Grafana dashboards and
+Confluence reports in minutes — no SQL, no warehouse, no setup.**
+
+<br/>
+
+[![Live Demo](https://img.shields.io/badge/▶%20Live%20Demo-Open%20the%20app-7C3AED?style=for-the-badge)](https://endpoint-ca3e638e-67ed-4763-92c4-f0ee39db7e19.agentbase-runtime.aiplatform.vngcloud.vn)
+
+[![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-backend-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
+[![Grafana](https://img.shields.io/badge/Grafana-11.5-F46800?logo=grafana&logoColor=white)](https://grafana.com/)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-storage-4169E1?logo=postgresql&logoColor=white)](https://www.postgresql.org/)
+![Multi-Agent](https://img.shields.io/badge/Multi--Agent-LLM%20pipeline-111111)
+
+<br/>
+
+<a href="https://endpoint-ca3e638e-67ed-4763-92c4-f0ee39db7e19.agentbase-runtime.aiplatform.vngcloud.vn">
+  <img src="docs/landing.png" alt="Data Analyst Assistant — upload a file, chat, get a verified dashboard" width="880">
+</a>
+
+</div>
+
+> ### 🔗 Live demo
+> **[endpoint-ca3e638e-67ed-4763-92c4-f0ee39db7e19.agentbase-runtime.aiplatform.vngcloud.vn](https://endpoint-ca3e638e-67ed-4763-92c4-f0ee39db7e19.agentbase-runtime.aiplatform.vngcloud.vn)**
+> Create an account on the landing page, upload a CSV/Excel file, and ask in plain language.
+
+---
 
 You're a business user, PO, or developer with a pile of data to analyze (campaign
 tracking, user behaviour, ad spend...). But turning it into insight means writing long,
@@ -85,6 +114,19 @@ renders before they ship — an empty panel is never published.**
 | **Designer** | Art-directs the dashboard: hero header, themed sections, per-panel colors from the org palette. |
 | **Responder** | Writes every user-facing reply in the project language, grounded in concrete results. |
 | **Doc drafter / reviewer** | Produces and refines the Confluence report (charts redrawn as SVG, not screenshotted). |
+
+---
+
+## ✨ Highlights
+
+- 🔬 **QA-verified dashboards** — every panel is rendered through Grafana's own query API and reviewed against the requirement. **An empty or broken panel is never shipped.**
+- 🛡️ **Quality enforced in code, not prompts** — empty-panel drop guards (two passes), live SQL validation + auto-repair, and a whitelisted styling vocabulary all run inside the build pipeline, so a creative model can't emit an un-renderable panel.
+- 🧠 **Two-tier planner** — a fast triage pass handles simple turns cheaply; non-trivial requests escalate to a deep reasoning model that returns an ordered action plan.
+- 🗣️ **Natural language, bilingual** — ask in English or Tiếng Việt; replies stay in your project's language.
+- ♻️ **Remembers your data** — each source gets a curated *knowledge document* that persists across sessions, so the agents never re-ask an answered question.
+- 📝 **Confluence reports** — polished, with charts **redrawn as crisp SVG** (not screenshots).
+- 🔌 **No SQL, no warehouse, no setup** — upload a file and chat; the platform handles ingestion, modelling, and rendering.
+- ⚙️ **Resilient by design** — per-task model selection with same-tier fallbacks, retrying cross-service calls, and a registry-backed data plane that auto-restores on every boot.
 
 ---
 
